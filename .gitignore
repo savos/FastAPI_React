@@ -63,13 +63,4 @@ docker-compose.override.yml
 htmlcov/
 .pytest_cache/
 
-# Claude Code configuration
-.claude/
 
-# Documentation files - all root markdown files
-AGENTS.md
-CLAUDE.md
-AUTOMATIC-MIGRATIONS-SETUP.md
-README.md
-GETTING-STARTED.md
-PROJECT-OVERVIEW.md
