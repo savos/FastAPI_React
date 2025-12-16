@@ -36,6 +36,12 @@ A **production-ready template** for building full-stack web applications using:
   - Health check endpoint
   - Database initialization logic
 
+- **Testing Framework**
+  - Pytest configured with async support
+  - Example test files (health check, database tests)
+  - Test fixtures for database and HTTP client
+  - Coverage reporting support
+
 ### ✅ Complete Frontend Infrastructure
 
 - **React 18 Application**
@@ -110,7 +116,6 @@ This is a **minimal stub**, so the following are intentionally omitted:
 - ❌ Email sending
 - ❌ File uploads
 - ❌ Payment processing
-- ❌ Testing framework setup
 - ❌ Admin panel
 - ❌ Logging infrastructure
 - ❌ Monitoring/metrics
@@ -152,6 +157,12 @@ FastAPI_React/
 │   │   ├── services/          # Business logic (empty)
 │   │   ├── alembic.ini        # Alembic configuration
 │   │   └── main.py            # FastAPI application
+│   ├── tests/                 # Pytest test suite
+│   │   ├── __init__.py
+│   │   ├── conftest.py        # Test fixtures
+│   │   ├── test_health.py     # Health endpoint tests
+│   │   └── test_example.py    # Example tests
+│   ├── pytest.ini             # Pytest configuration
 │   ├── Dockerfile             # Development Dockerfile
 │   └── requirements.txt       # Python dependencies
 ├── deploy/
@@ -251,7 +262,7 @@ This stub is perfect for:
 
 1. **Enable Authentication**: Configure fastapi-users
 2. **Add Email**: Install and configure fastapi-mail
-3. **Add Tests**: Set up pytest/jest
+3. **Expand Tests**: Add more test coverage for your endpoints
 4. **Add Logging**: Configure Python logging
 5. **Add Caching**: Integrate Redis
 

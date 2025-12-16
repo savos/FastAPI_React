@@ -1,6 +1,6 @@
 # Automatic Database Migrations - Setup Complete
 
-This document summarizes the automatic database migration setup for the Domain Renewal Reminder application.
+This document summarizes the automatic database migration setup for this application.
 
 ## What Was Changed
 
@@ -70,7 +70,7 @@ To manually run migrations locally:
 ./deploy/run-migrations.sh
 
 # Option 2: Run directly
-docker exec drr-backend bash -c "cd /backend/app && python -m alembic upgrade head"
+docker exec app-backend bash -c "cd /backend/app && python -m alembic upgrade head"
 ```
 
 ## Key Features
@@ -148,9 +148,9 @@ If you need to rollback the automatic migration feature:
 
 For issues with migrations:
 
-1. Check deployment logs: `tail -100 /home/drr-root/drr/deploy/logs/deploy_*.log`
+1. Check deployment logs in `deploy/logs/` directory
 2. Run manually: `./deploy/run-migrations.sh`
-3. Check backend logs: `docker logs drr-backend --tail 100`
+3. Check backend logs: `docker logs app-backend --tail 100`
 4. Review: `deploy/MIGRATIONS.md`
 
 ## Success Criteria

@@ -297,7 +297,7 @@ else
   migration_exit_code=$?
   log "WARNING: Database migration failed with exit code $migration_exit_code"
   log "Deployment will continue, but database schema may be out of sync"
-  log "You may need to manually run: docker exec drr-backend bash -c 'cd /backend/app && python -m alembic upgrade head'"
+  log "You may need to manually run: docker exec app-backend bash -c 'cd /backend/app && python -m alembic upgrade head'"
 fi
 
 log "Pruning unused Docker images"

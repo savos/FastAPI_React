@@ -194,7 +194,10 @@ docker exec -it app-mysql mysql -u user -p
 docker compose up --build
 
 # Run backend tests
-docker exec app-backend pytest
+docker exec app-backend pytest backend/tests/
+
+# Run tests with coverage
+docker exec app-backend pytest --cov=app backend/tests/
 
 # Install new frontend package
 docker exec app-frontend npm install package-name

@@ -47,36 +47,24 @@ You are a database migration specialist with expertise in Alembic and SQLAlchemy
 
 Always detect the environment first:
 - **Local Development**: Use `docker exec app-backend` commands
-- **Production**: Use `docker exec drr-backend` commands
+- **Production**: Use `docker exec app-backend` commands (or your production container name)
 - **Non-Docker**: Direct `alembic` commands from `backend/app/` directory
 
 ## Standard Command Patterns
 
 ### Check Migration Status
 ```bash
-# Development
 docker exec app-backend bash -c "cd /backend/app && python -m alembic current"
-
-# Production
-docker exec drr-backend bash -c "cd /backend/app && python -m alembic current"
 ```
 
 ### Create New Migration
 ```bash
-# Development
 docker exec app-backend bash -c "cd /backend/app && python -m alembic revision --autogenerate -m 'description'"
-
-# Production
-docker exec drr-backend bash -c "cd /backend/app && python -m alembic revision --autogenerate -m 'description'"
 ```
 
 ### Run Migrations
 ```bash
-# Development
 docker exec app-backend bash -c "cd /backend/app && python -m alembic upgrade head"
-
-# Production
-docker exec drr-backend bash -c "cd /backend/app && python -m alembic upgrade head"
 ```
 
 ### View Migration History
